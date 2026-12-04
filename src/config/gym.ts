@@ -1,7 +1,7 @@
 export const gym = {
-  name: "SCOOT FITNESS",
+  name: "NEXT LEVEL FITNESS",
   descriptor: "ATHLETIC CLUB",
-  location: "182, Bharathiyar St, Arcot, Tamil Nadu 632503",
+  location: "64, 1st Floor, DR Theatre Complex, E.S.I Stop, MBT Rd, Sipcot, Ranipet, Tamil Nadu 632403",
   phone: "",
   email: "",
   openHours: "Open daily · 5:00 AM – 11:00 PM",

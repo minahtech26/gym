@@ -118,7 +118,7 @@ function GymHome() {
       eyebrow: `${plan.duration} package`,
       body: plan.description,
       bullets: [`Package price: ₹${formatPrice(plan.price)}`, `Package: ${plan.duration}`],
-      actionLabel: "ENQUIRE WITH SCOOT FITNESS",
+      actionLabel: `ENQUIRE WITH ${gym.name}`,
       onAction: () => goToBooking({ plan: plan.name }),
     });
   };
@@ -628,7 +628,7 @@ function MembershipSection({
         <SectionTitle
           kicker="INVEST IN YOURSELF"
           title={<>Membership packages <span className="text-lime"> & pricing.</span></>}
-          copy="Choose the membership period that works for you. Prices below are the packages provided by SCOOT FITNESS."
+          copy={`Choose the membership period that works for you. Prices below are the packages provided by ${gym.name}.`}
         />
         <div className="plan-grid">
           {plans.map((plan, index) => (
@@ -668,7 +668,7 @@ function MembershipSection({
                     name: rate.name,
                     duration: rate.group,
                     price: rate.price,
-                    description: "Personal training rate provided by SCOOT FITNESS.",
+                    description: `Personal training rate provided by ${gym.name}.`,
                   })}
                 >
                   ENQUIRE <ArrowUpRight size={15} />
@@ -995,7 +995,7 @@ function ContactSection({
               <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(gym.location)}`} target="_blank" rel="noreferrer"><span><MapPin size={17} /></span><div><small>COME SAY HELLO</small><strong>{gym.location}</strong></div><ArrowUpRight size={16} /></a>
               {gym.email && <a href={`mailto:${gym.email}`}><span><Mail size={17} /></span><div><small>EMAIL THE CLUB</small><strong>{gym.email}</strong></div><ArrowUpRight size={16} /></a>}
             </div>
-            <div className="contact-social"><span>FOLLOW THE CLUB</span><a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram"><Camera size={17} /></a><span>@scootfitness</span></div>
+            <div className="contact-social"><span>FOLLOW THE CLUB</span><a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram"><Camera size={17} /></a><span>INSTAGRAM</span></div>
           </Reveal>
           <Reveal className="booking-card" delay={0.12}>
             <div className="booking-card__head"><span>YOUR NEXT MOVE</span><span><span className="eyebrow__dot" /> NO PRESSURE</span></div>
