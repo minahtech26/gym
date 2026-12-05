@@ -1042,7 +1042,7 @@ function SiteFooter() {
           <a className="footer-top" href="#home">BACK TO TOP <ChevronDown size={15} /></a>
         </div>
         <div className="site-footer__bottom">
-          <span>© {new Date().getFullYear()} {gym.name} Athletic Club. Demo website by MINAH TECH.</span>
+          <span>© {new Date().getFullYear()} {gym.name}. Demo website by MINAH TECH.</span>
           <span>DESIGNED TO MOVE YOU <span className="footer-spark">✳</span></span>
         </div>
       </div>

@@ -1,7 +1,7 @@
 export const gym = {
-  name: "NEXT LEVEL FITNESS",
-  descriptor: "ATHLETIC CLUB",
-  location: "64, 1st Floor, DR Theatre Complex, E.S.I Stop, MBT Rd, Sipcot, Ranipet, Tamil Nadu 632403",
+  name: "Fusion24 Fitness Studio",
+  descriptor: "PREMIUM FITNESS",
+  location: "2nd Floor, M.B, No.122/B, T Road, Muthukadai, Ranipet, Tamil Nadu 632401",
   phone: "",
   email: "",
   openHours: "Open daily · 5:00 AM – 11:00 PM",
